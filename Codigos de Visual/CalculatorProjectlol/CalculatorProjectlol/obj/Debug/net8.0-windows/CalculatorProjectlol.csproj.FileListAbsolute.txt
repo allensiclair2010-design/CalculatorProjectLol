@@ -1,0 +1,16 @@
+E:\Codigos de Visual\CalculatorProjectlol\CalculatorProjectlol\obj\Debug\net8.0-windows\CalculatorProjectlol.csproj.GenerateResource.cache
+E:\Codigos de Visual\CalculatorProjectlol\CalculatorProjectlol\obj\Debug\net8.0-windows\CalculatorProjectlol.GeneratedMSBuildEditorConfig.editorconfig
+E:\Codigos de Visual\CalculatorProjectlol\CalculatorProjectlol\obj\Debug\net8.0-windows\CalculatorProjectlol.AssemblyInfoInputs.cache
+E:\Codigos de Visual\CalculatorProjectlol\CalculatorProjectlol\obj\Debug\net8.0-windows\CalculatorProjectlol.AssemblyInfo.cs
+E:\Codigos de Visual\CalculatorProjectlol\CalculatorProjectlol\obj\Debug\net8.0-windows\CalculatorProjectlol.csproj.CoreCompileInputs.cache
+E:\Codigos de Visual\CalculatorProjectlol\CalculatorProjectlol\bin\Debug\net8.0-windows\CalculatorProjectlol.exe
+E:\Codigos de Visual\CalculatorProjectlol\CalculatorProjectlol\bin\Debug\net8.0-windows\CalculatorProjectlol.deps.json
+E:\Codigos de Visual\CalculatorProjectlol\CalculatorProjectlol\bin\Debug\net8.0-windows\CalculatorProjectlol.runtimeconfig.json
+E:\Codigos de Visual\CalculatorProjectlol\CalculatorProjectlol\bin\Debug\net8.0-windows\CalculatorProjectlol.dll
+E:\Codigos de Visual\CalculatorProjectlol\CalculatorProjectlol\bin\Debug\net8.0-windows\CalculatorProjectlol.pdb
+E:\Codigos de Visual\CalculatorProjectlol\CalculatorProjectlol\obj\Debug\net8.0-windows\CalculatorProjectlol.Form1.resources
+E:\Codigos de Visual\CalculatorProjectlol\CalculatorProjectlol\obj\Debug\net8.0-windows\CalculatorProjectlol.dll
+E:\Codigos de Visual\CalculatorProjectlol\CalculatorProjectlol\obj\Debug\net8.0-windows\refint\CalculatorProjectlol.dll
+E:\Codigos de Visual\CalculatorProjectlol\CalculatorProjectlol\obj\Debug\net8.0-windows\CalculatorProjectlol.pdb
+E:\Codigos de Visual\CalculatorProjectlol\CalculatorProjectlol\obj\Debug\net8.0-windows\CalculatorProjectlol.genruntimeconfig.cache
+E:\Codigos de Visual\CalculatorProjectlol\CalculatorProjectlol\obj\Debug\net8.0-windows\ref\CalculatorProjectlol.dll
